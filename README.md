@@ -4,13 +4,13 @@
 
 **An Immersive 3D Music Discovery Experience**
 
+**🚀 [Try it now at https://sonic-warp.vercel.app](https://sonic-warp.vercel.app)**
+
 [![Live Demo](https://img.shields.io/badge/Live-Demo-1DB954?style=for-the-badge&logo=spotify)](https://sonic-warp.vercel.app)
 [![Made with React](https://img.shields.io/badge/Made%20with-React-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org/)
 [![Three.js](https://img.shields.io/badge/Powered%20by-Three.js-000000?style=for-the-badge&logo=three.js)](https://threejs.org/)
 
 *Fly through your music library in a stunning 3D helix visualization*
-
-
 
 </div>
 
@@ -177,8 +177,6 @@ This is a showcase project demonstrating advanced web development capabilities.
 ---
 
 <div align="center">
-
-**Built with ❤️ and ☕**
 
 *Experience music in a whole new dimension*
 
