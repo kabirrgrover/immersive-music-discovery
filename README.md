@@ -10,7 +10,7 @@
 
 *Fly through your music library in a stunning 3D helix visualization*
 
-![Sonic Warp Preview](https://via.placeholder.com/1200x600/050510/1DB954?text=Sonic+Warp+Preview)
+
 
 </div>
 
@@ -33,7 +33,6 @@ Built with cutting-edge web technologies, Sonic Warp combines the power of Spoti
 
 ### 👋 **Hand Gesture Control**
 - Wave to browse through tracks
-- Swipe to navigate the helix
 - Completely hands-free experience using your webcam
 
 ### 🎨 **Dynamic Theming**
@@ -55,10 +54,8 @@ Built with cutting-edge web technologies, Sonic Warp combines the power of Spoti
 
 ### 📊 **Music Discovery**
 - 115+ curated tracks across all genres
-- Punjabi hits (Karan Aujla, Diljit Dosanjh, Shubh)
-- Hip-Hop legends (Drake, Kendrick Lamar, Travis Scott)
-- Pop favorites (Taylor Swift, Billie Eilish, Sabrina Carpenter)
-- Electronic & EDM (Fred Again, Swedish House Mafia, Avicii)
+- Diverse selection spanning multiple decades and styles
+- Regular updates with trending tracks
 
 ---
 
@@ -107,7 +104,6 @@ Built with cutting-edge web technologies, Sonic Warp combines the power of Spoti
 
 ### **Gesture Navigation**
 - **Wave Left/Right** - Rotate helix
-- **Swipe Up/Down** - Scroll through tracks
 - **Point & Hold** - Select track
 - **Open Palm** - Pause/Resume
 
@@ -155,23 +151,7 @@ Sonic Warp is deployed on **Vercel** with:
 
 ---
 
-## 📸 Screenshots
 
-<div align="center">
-
-### Login Experience
-*Premium kinetic typography with animated effects*
-
-### 3D Helix Visualization
-*Navigate through albums in stunning 3D space*
-
-### Hand Gesture Control
-*Wave-based navigation for hands-free control*
-
-### Dynamic Theming
-*UI adapts to album art colors in real-time*
-
-</div>
 
 ---
 
@@ -190,7 +170,7 @@ This project showcases expertise in:
 
 ## 📝 License
 
-Copyright © 2024 Sonic Warp. All rights reserved.
+Copyright © 2025 Sonic Warp. All rights reserved.
 
 This is a showcase project demonstrating advanced web development capabilities.
 
@@ -202,6 +182,8 @@ This is a showcase project demonstrating advanced web development capabilities.
 
 *Experience music in a whole new dimension*
 
-[Live Demo](https://sonic-warp.vercel.app) • [Report Issue](mailto:your-email@example.com)
+**🚀 [Try it now at https://sonic-warp.vercel.app](https://sonic-warp.vercel.app)**
+
+[Report Issue](mailto:your-email@example.com)
 
 </div>
