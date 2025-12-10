@@ -4,7 +4,7 @@
 
 **An Immersive 3D Music Discovery Experience**
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-1DB954?style=for-the-badge&logo=spotify)](https://your-deployment-url.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-1DB954?style=for-the-badge&logo=spotify)](https://sonic-warp.vercel.app)
 [![Made with React](https://img.shields.io/badge/Made%20with-React-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org/)
 [![Three.js](https://img.shields.io/badge/Powered%20by-Three.js-000000?style=for-the-badge&logo=three.js)](https://threejs.org/)
 
@@ -202,6 +202,6 @@ This is a showcase project demonstrating advanced web development capabilities.
 
 *Experience music in a whole new dimension*
 
-[Live Demo](https://your-deployment-url.vercel.app) • [Report Issue](mailto:your-email@example.com)
+[Live Demo](https://sonic-warp.vercel.app) • [Report Issue](mailto:your-email@example.com)
 
 </div>
